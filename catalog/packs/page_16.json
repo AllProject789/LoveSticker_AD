@@ -65,6 +65,19 @@
       "created": "4 years ago",
       "sticker_count": 30,
       "details_file": "catalog/pack-details/266.json"
+    },
+    {
+      "identifier": 265,
+      "name": "Hot Couple Love Stickers 38",
+      "publisher": "Raj Dhakar",
+      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/265/tray.png",
+      "premium": "true",
+      "animated": "false",
+      "downloads": "12.1 K",
+      "size": "629 KB",
+      "created": "4 years ago",
+      "sticker_count": 21,
+      "details_file": "catalog/pack-details/265.json"
     }
   ]
 }

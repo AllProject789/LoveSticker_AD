@@ -2,19 +2,6 @@
   "page": 22,
   "packs": [
     {
-      "identifier": 220,
-      "name": "Oggy and the Cockroaches Stickers 1",
-      "publisher": "Raj Dhakar",
-      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/220/tray.png",
-      "premium": "false",
-      "animated": "false",
-      "downloads": "1.58 K",
-      "size": "437 KB",
-      "created": "4 years ago",
-      "sticker_count": 15,
-      "details_file": "catalog/pack-details/220.json"
-    },
-    {
       "identifier": 219,
       "name": "Hot And Cute Girl Stickers 3",
       "publisher": "Raj Dhakar",
@@ -78,6 +65,19 @@
       "created": "4 years ago",
       "sticker_count": 20,
       "details_file": "catalog/pack-details/210.json"
+    },
+    {
+      "identifier": 208,
+      "name": "Anime Kissing Stickers 2",
+      "publisher": "Raj Dhakar",
+      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/208/tray.png",
+      "premium": "false",
+      "animated": "false",
+      "downloads": "3.78 K",
+      "size": "1 MB",
+      "created": "4 years ago",
+      "sticker_count": 30,
+      "details_file": "catalog/pack-details/208.json"
     }
   ]
 }

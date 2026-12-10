@@ -2,6 +2,19 @@
   "page": 8,
   "packs": [
     {
+      "identifier": 68,
+      "name": "Love Stickers 12",
+      "publisher": "Raj Dhakar",
+      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/68/tray.png",
+      "premium": "true",
+      "animated": "false",
+      "downloads": "12.07 K",
+      "size": "586 KB",
+      "created": "3 years ago",
+      "sticker_count": 30,
+      "details_file": "catalog/pack-details/68.json"
+    },
+    {
       "identifier": 45,
       "name": "Couple Love Stickers 4",
       "publisher": "Raj Dhakar",
@@ -65,19 +78,6 @@
       "created": "3 years ago",
       "sticker_count": 30,
       "details_file": "catalog/pack-details/36.json"
-    },
-    {
-      "identifier": 83,
-      "name": "Couple Love Stickers 12",
-      "publisher": "Raj Dhakar",
-      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/83/tray.png",
-      "premium": "true",
-      "animated": "false",
-      "downloads": "8.54 K",
-      "size": "586 KB",
-      "created": "3 years ago",
-      "sticker_count": 20,
-      "details_file": "catalog/pack-details/83.json"
     }
   ]
 }

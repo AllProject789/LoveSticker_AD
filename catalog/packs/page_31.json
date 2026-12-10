@@ -2,19 +2,6 @@
   "page": 31,
   "packs": [
     {
-      "identifier": 144,
-      "name": "Cute Girl Stickers 2",
-      "publisher": "Raj Dhakar",
-      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/144/tray.png",
-      "premium": "false",
-      "animated": "false",
-      "downloads": "721",
-      "size": "1 MB",
-      "created": "4 years ago",
-      "sticker_count": 30,
-      "details_file": "catalog/pack-details/144.json"
-    },
-    {
       "identifier": 143,
       "name": "Princess Stickers 1",
       "publisher": "Raj Dhakar",
@@ -78,6 +65,19 @@
       "created": "4 years ago",
       "sticker_count": 18,
       "details_file": "catalog/pack-details/139.json"
+    },
+    {
+      "identifier": 138,
+      "name": "Couple Love Stickers 19",
+      "publisher": "Raj Dhakar",
+      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/138/tray.png",
+      "premium": "true",
+      "animated": "false",
+      "downloads": "234",
+      "size": "545 KB",
+      "created": "4 years ago",
+      "sticker_count": 20,
+      "details_file": "catalog/pack-details/138.json"
     }
   ]
 }

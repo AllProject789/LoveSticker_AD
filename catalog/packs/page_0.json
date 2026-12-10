@@ -2,6 +2,19 @@
   "page": 0,
   "packs": [
     {
+      "identifier": 382,
+      "name": "Couple Hug Stickers 1",
+      "publisher": "Raj Dhakar",
+      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/382/tray.png",
+      "premium": "false",
+      "animated": "false",
+      "downloads": "0",
+      "size": "600 KB",
+      "created": "2026-12-10",
+      "sticker_count": 17,
+      "details_file": "catalog/pack-details/382.json"
+    },
+    {
       "identifier": 377,
       "name": "Hot Couple Love Stickers 44 (Animated)",
       "publisher": "Raj Dhakar",
@@ -65,19 +78,6 @@
       "created": "8 months ago",
       "sticker_count": 20,
       "details_file": "catalog/pack-details/371.json"
-    },
-    {
-      "identifier": 370,
-      "name": "Hot Couple Love Stickers 40 (Animated)",
-      "publisher": "Raj Dhakar",
-      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/370/tray.png",
-      "premium": "true",
-      "animated": "true",
-      "downloads": "3.61 K",
-      "size": "7 MB",
-      "created": "8 months ago",
-      "sticker_count": 20,
-      "details_file": "catalog/pack-details/370.json"
     }
   ]
 }

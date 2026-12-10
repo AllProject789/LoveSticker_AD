@@ -2,19 +2,6 @@
   "page": 28,
   "packs": [
     {
-      "identifier": 163,
-      "name": "Anime Kissing Stickers 2",
-      "publisher": "Raj Dhakar",
-      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/163/tray.png",
-      "premium": "true",
-      "animated": "false",
-      "downloads": "1.22 K",
-      "size": "998 KB",
-      "created": "4 years ago",
-      "sticker_count": 26,
-      "details_file": "catalog/pack-details/163.json"
-    },
-    {
       "identifier": 162,
       "name": "Baby Stickers 10",
       "publisher": "Raj Dhakar",
@@ -78,6 +65,19 @@
       "created": "4 years ago",
       "sticker_count": 25,
       "details_file": "catalog/pack-details/157.json"
+    },
+    {
+      "identifier": 156,
+      "name": "Anime Stickers 1",
+      "publisher": "Raj Dhakar",
+      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/156/tray.png",
+      "premium": "false",
+      "animated": "false",
+      "downloads": "1.59 K",
+      "size": "1 MB",
+      "created": "4 years ago",
+      "sticker_count": 30,
+      "details_file": "catalog/pack-details/156.json"
     }
   ]
 }

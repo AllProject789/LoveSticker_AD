@@ -2,6 +2,19 @@
   "page": 4,
   "packs": [
     {
+      "identifier": 303,
+      "name": "Cat Love Stickers 4",
+      "publisher": "Raj Dhakar",
+      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/303/tray.png",
+      "premium": "true",
+      "animated": "false",
+      "downloads": "25.62 K",
+      "size": "404 KB",
+      "created": "3 years ago",
+      "sticker_count": 15,
+      "details_file": "catalog/pack-details/303.json"
+    },
+    {
       "identifier": 301,
       "name": "Cute Girl Stickers 10",
       "publisher": "Raj Dhakar",
@@ -65,19 +78,6 @@
       "created": "3 years ago",
       "sticker_count": 20,
       "details_file": "catalog/pack-details/89.json"
-    },
-    {
-      "identifier": 250,
-      "name": "Couple Love Stickers 36 (Animated)",
-      "publisher": "Raj Dhakar",
-      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/250/tray.png",
-      "premium": "true",
-      "animated": "true",
-      "downloads": "66.07 K",
-      "size": "4 MB",
-      "created": "3 years ago",
-      "sticker_count": 10,
-      "details_file": "catalog/pack-details/250.json"
     }
   ]
 }

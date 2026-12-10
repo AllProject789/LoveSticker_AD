@@ -2,19 +2,6 @@
   "page": 37,
   "packs": [
     {
-      "identifier": 131,
-      "name": "Christmas Girl Stickers 4",
-      "publisher": "Raj Dhakar",
-      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/131/tray.png",
-      "premium": "false",
-      "animated": "false",
-      "downloads": "171",
-      "size": "518 KB",
-      "created": "5 years ago",
-      "sticker_count": 30,
-      "details_file": "catalog/pack-details/131.json"
-    },
-    {
       "identifier": 132,
       "name": "Love Stickers 19",
       "publisher": "Raj Dhakar",

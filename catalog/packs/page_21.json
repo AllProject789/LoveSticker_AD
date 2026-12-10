@@ -2,19 +2,6 @@
   "page": 21,
   "packs": [
     {
-      "identifier": 230,
-      "name": "Hot Couple Love Stickers 29",
-      "publisher": "Raj Dhakar",
-      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/230/tray.png",
-      "premium": "true",
-      "animated": "false",
-      "downloads": "2.46 K",
-      "size": "253 KB",
-      "created": "4 years ago",
-      "sticker_count": 8,
-      "details_file": "catalog/pack-details/230.json"
-    },
-    {
       "identifier": 229,
       "name": "Couple Kissing Stickers 16",
       "publisher": "Raj Dhakar",
@@ -78,6 +65,19 @@
       "created": "4 years ago",
       "sticker_count": 25,
       "details_file": "catalog/pack-details/221.json"
+    },
+    {
+      "identifier": 220,
+      "name": "Oggy and the Cockroaches Stickers 1",
+      "publisher": "Raj Dhakar",
+      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/220/tray.png",
+      "premium": "false",
+      "animated": "false",
+      "downloads": "1.58 K",
+      "size": "437 KB",
+      "created": "4 years ago",
+      "sticker_count": 15,
+      "details_file": "catalog/pack-details/220.json"
     }
   ]
 }

@@ -2,19 +2,6 @@
   "page": 33,
   "packs": [
     {
-      "identifier": 54,
-      "name": "Love Stickers 7",
-      "publisher": "Raj Dhakar",
-      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/54/tray.png",
-      "premium": "false",
-      "animated": "false",
-      "downloads": "4.22 K",
-      "size": "695 KB",
-      "created": "5 years ago",
-      "sticker_count": 30,
-      "details_file": "catalog/pack-details/54.json"
-    },
-    {
       "identifier": 123,
       "name": "Shinchan Stickers 1",
       "publisher": "Raj Dhakar",
@@ -78,6 +65,19 @@
       "created": "5 years ago",
       "sticker_count": 21,
       "details_file": "catalog/pack-details/48.json"
+    },
+    {
+      "identifier": 46,
+      "name": "Romantic Couple Love Stickers 3",
+      "publisher": "Raj Dhakar",
+      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/46/tray.png",
+      "premium": "false",
+      "animated": "false",
+      "downloads": "4.05 K",
+      "size": "452 KB",
+      "created": "5 years ago",
+      "sticker_count": 22,
+      "details_file": "catalog/pack-details/46.json"
     }
   ]
 }

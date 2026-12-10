@@ -2,19 +2,6 @@
   "page": 35,
   "packs": [
     {
-      "identifier": 38,
-      "name": "Daily Quote Stickers 1",
-      "publisher": "Raj Dhakar",
-      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/38/tray.png",
-      "premium": "false",
-      "animated": "false",
-      "downloads": "3.01 K",
-      "size": "413 KB",
-      "created": "5 years ago",
-      "sticker_count": 15,
-      "details_file": "catalog/pack-details/38.json"
-    },
-    {
       "identifier": 37,
       "name": "Doraemon Stickers 1",
       "publisher": "Raj Dhakar",
@@ -78,6 +65,19 @@
       "created": "5 years ago",
       "sticker_count": 30,
       "details_file": "catalog/pack-details/26.json"
+    },
+    {
+      "identifier": 19,
+      "name": "Black Emoji Stickers 1",
+      "publisher": "Raj Dhakar",
+      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/19/tray.png",
+      "premium": "false",
+      "animated": "false",
+      "downloads": "2.79 K",
+      "size": "397 KB",
+      "created": "5 years ago",
+      "sticker_count": 30,
+      "details_file": "catalog/pack-details/19.json"
     }
   ]
 }

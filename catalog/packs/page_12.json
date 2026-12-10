@@ -2,6 +2,19 @@
   "page": 12,
   "packs": [
     {
+      "identifier": 248,
+      "name": "Couple Love Stickers 35",
+      "publisher": "Raj Dhakar",
+      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/248/tray.png",
+      "premium": "true",
+      "animated": "false",
+      "downloads": "10.96 K",
+      "size": "534 KB",
+      "created": "3 years ago",
+      "sticker_count": 21,
+      "details_file": "catalog/pack-details/248.json"
+    },
+    {
       "identifier": 300,
       "name": "Love Stickers 53",
       "publisher": "Raj Dhakar",
