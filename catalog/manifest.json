@@ -2,8 +2,8 @@
   "schema_version": 1,
   "catalog_version": "2026.11.04-100933",
   "generated_at": "2026-12-10T03:56:35Z",
-  "total_packs": 212,
-  "total_pages": 36,
+  "total_packs": 186,
+  "total_pages": 31,
   "pages": [
     {
       "page": 0,
@@ -128,26 +128,6 @@
     {
       "page": 30,
       "file": "catalog/packs/page_30.json"
-    },
-    {
-      "page": 31,
-      "file": "catalog/packs/page_31.json"
-    },
-    {
-      "page": 32,
-      "file": "catalog/packs/page_32.json"
-    },
-    {
-      "page": 33,
-      "file": "catalog/packs/page_33.json"
-    },
-    {
-      "page": 34,
-      "file": "catalog/packs/page_34.json"
-    },
-    {
-      "page": 35,
-      "file": "catalog/packs/page_35.json"
     }
   ],
   "repository": {

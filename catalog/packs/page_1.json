@@ -54,30 +54,30 @@
       "details_file": "catalog/pack-details/359.json"
     },
     {
-      "identifier": 381,
-      "name": "Couple Love Stickers 61",
+      "identifier": 374,
+      "name": "Couple Love Stickers 45",
       "publisher": "Raj Dhakar",
-      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/381/tray.png",
-      "premium": "true",
-      "animated": "false",
-      "downloads": "532",
-      "size": "254 KB",
-      "created": "9 months ago",
-      "sticker_count": 20,
-      "details_file": "catalog/pack-details/381.json"
-    },
-    {
-      "identifier": 380,
-      "name": "Couple Love Stickers 60",
-      "publisher": "Raj Dhakar",
-      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/380/tray.png",
+      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/374/tray.png",
       "premium": "false",
       "animated": "false",
-      "downloads": "1.37 K",
-      "size": "272 KB",
+      "downloads": "1.49 K",
+      "size": "814 KB",
       "created": "9 months ago",
-      "sticker_count": 19,
-      "details_file": "catalog/pack-details/380.json"
+      "sticker_count": 11,
+      "details_file": "catalog/pack-details/374.json"
+    },
+    {
+      "identifier": 373,
+      "name": "Cute Teddy Love Stickers 2",
+      "publisher": "Raj Dhakar",
+      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/373/tray.png",
+      "premium": "false",
+      "animated": "false",
+      "downloads": "810",
+      "size": "1 MB",
+      "created": "9 months ago",
+      "sticker_count": 15,
+      "details_file": "catalog/pack-details/373.json"
     }
   ]
 }
