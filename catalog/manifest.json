@@ -2,8 +2,8 @@
   "schema_version": 1,
   "catalog_version": "2026.11.04-100933",
   "generated_at": "2026-12-10T03:56:35Z",
-  "total_packs": 227,
-  "total_pages": 38,
+  "total_packs": 212,
+  "total_pages": 36,
   "pages": [
     {
       "page": 0,
@@ -148,14 +148,6 @@
     {
       "page": 35,
       "file": "catalog/packs/page_35.json"
-    },
-    {
-      "page": 36,
-      "file": "catalog/packs/page_36.json"
-    },
-    {
-      "page": 37,
-      "file": "catalog/packs/page_37.json"
     }
   ],
   "repository": {

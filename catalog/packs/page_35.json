@@ -2,82 +2,30 @@
   "page": 35,
   "packs": [
     {
-      "identifier": 37,
-      "name": "Doraemon Stickers 1",
+      "identifier": 135,
+      "name": "Happy New Year Stickers",
       "publisher": "Raj Dhakar",
-      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/37/tray.png",
-      "premium": "true",
-      "animated": "false",
-      "downloads": "2.33 K",
-      "size": "437 KB",
-      "created": "5 years ago",
-      "sticker_count": 15,
-      "details_file": "catalog/pack-details/37.json"
-    },
-    {
-      "identifier": 34,
-      "name": "Romantic Couple Stickers 2",
-      "publisher": "Raj Dhakar",
-      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/34/tray.png",
+      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/135/tray.png",
       "premium": "false",
       "animated": "false",
-      "downloads": "4.27 K",
-      "size": "1 MB",
+      "downloads": "338",
+      "size": "905 KB",
       "created": "5 years ago",
-      "sticker_count": 30,
-      "details_file": "catalog/pack-details/34.json"
+      "sticker_count": 29,
+      "details_file": "catalog/pack-details/135.json"
     },
     {
-      "identifier": 29,
-      "name": "Cute Girl Stickers 1",
+      "identifier": 136,
+      "name": "Minions Animated Stickers 1",
       "publisher": "Raj Dhakar",
-      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/29/tray.png",
+      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/136/tray.png",
       "premium": "false",
-      "animated": "false",
-      "downloads": "2.56 K",
-      "size": "396 KB",
+      "animated": "true",
+      "downloads": "1.03 K",
+      "size": "5 MB",
       "created": "5 years ago",
-      "sticker_count": 16,
-      "details_file": "catalog/pack-details/29.json"
-    },
-    {
-      "identifier": 21,
-      "name": "3D Emoji Stickers 3 (Girls)",
-      "publisher": "Raj Dhakar",
-      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/21/tray.png",
-      "premium": "false",
-      "animated": "false",
-      "downloads": "4.36 K",
-      "size": "254 KB",
-      "created": "5 years ago",
-      "sticker_count": 27,
-      "details_file": "catalog/pack-details/21.json"
-    },
-    {
-      "identifier": 26,
-      "name": "Emoji Stickers 2",
-      "publisher": "Raj Dhakar",
-      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/26/tray.png",
-      "premium": "false",
-      "animated": "false",
-      "downloads": "4.31 K",
-      "size": "565 KB",
-      "created": "5 years ago",
-      "sticker_count": 30,
-      "details_file": "catalog/pack-details/26.json"
-    },
-    {
-      "identifier": 19,
-      "name": "Black Emoji Stickers 1",
-      "publisher": "Raj Dhakar",
-      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/19/tray.png",
-      "premium": "false",
-      "animated": "false",
-      "downloads": "2.79 K",
-      "size": "397 KB",
-      "created": "5 years ago",
-      "sticker_count": 30,
-      "details_file": "catalog/pack-details/19.json"
+      "sticker_count": 20,
+      "details_file": "catalog/pack-details/136.json"
     }
   ]
 }
