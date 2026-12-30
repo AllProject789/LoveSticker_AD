@@ -2,45 +2,6 @@
   "page": 20,
   "packs": [
     {
-      "identifier": 53,
-      "name": "Cute Couple Stickers 5",
-      "publisher": "Romantic Stickers",
-      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/53/tray.png",
-      "premium": "false",
-      "animated": "false",
-      "downloads": "4.57 K",
-      "size": "795 KB",
-      "created": "4 years ago",
-      "sticker_count": 24,
-      "details_file": "catalog/pack-details/53.json"
-    },
-    {
-      "identifier": 174,
-      "name": "Baby Stickers 11",
-      "publisher": "Romantic Stickers",
-      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/174/tray.png",
-      "premium": "false",
-      "animated": "false",
-      "downloads": "1.84 K",
-      "size": "446 KB",
-      "created": "4 years ago",
-      "sticker_count": 20,
-      "details_file": "catalog/pack-details/174.json"
-    },
-    {
-      "identifier": 173,
-      "name": "Anime Stickers 2",
-      "publisher": "Romantic Stickers",
-      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/173/tray.png",
-      "premium": "false",
-      "animated": "false",
-      "downloads": "355",
-      "size": "965 KB",
-      "created": "4 years ago",
-      "sticker_count": 30,
-      "details_file": "catalog/pack-details/173.json"
-    },
-    {
       "identifier": 172,
       "name": "Love Stickers 25",
       "publisher": "Romantic Stickers",
@@ -78,6 +39,45 @@
       "created": "4 years ago",
       "sticker_count": 17,
       "details_file": "catalog/pack-details/169.json"
+    },
+    {
+      "identifier": 167,
+      "name": "Love Stickers 23",
+      "publisher": "Romantic Stickers",
+      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/167/tray.png",
+      "premium": "false",
+      "animated": "false",
+      "downloads": "1.53 K",
+      "size": "348 KB",
+      "created": "4 years ago",
+      "sticker_count": 19,
+      "details_file": "catalog/pack-details/167.json"
+    },
+    {
+      "identifier": 165,
+      "name": "Soulmate :  Love Stickers 22",
+      "publisher": "Romantic Stickers",
+      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/165/tray.png",
+      "premium": "true",
+      "animated": "false",
+      "downloads": "2.06 K",
+      "size": "837 KB",
+      "created": "4 years ago",
+      "sticker_count": 27,
+      "details_file": "catalog/pack-details/165.json"
+    },
+    {
+      "identifier": 163,
+      "name": "Anime Kissing Stickers 2",
+      "publisher": "Romantic Stickers",
+      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/163/tray.png",
+      "premium": "true",
+      "animated": "false",
+      "downloads": "1.22 K",
+      "size": "998 KB",
+      "created": "4 years ago",
+      "sticker_count": 26,
+      "details_file": "catalog/pack-details/163.json"
     }
   ]
 }

@@ -2,71 +2,6 @@
   "page": 24,
   "packs": [
     {
-      "identifier": 145,
-      "name": "Anime Kiss Stickers 1",
-      "publisher": "Romantic Stickers",
-      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/145/tray.png",
-      "premium": "true",
-      "animated": "false",
-      "downloads": "1.63 K",
-      "size": "869 KB",
-      "created": "4 years ago",
-      "sticker_count": 27,
-      "details_file": "catalog/pack-details/145.json"
-    },
-    {
-      "identifier": 144,
-      "name": "Cute Girl Stickers 2",
-      "publisher": "Romantic Stickers",
-      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/144/tray.png",
-      "premium": "false",
-      "animated": "false",
-      "downloads": "721",
-      "size": "1 MB",
-      "created": "4 years ago",
-      "sticker_count": 30,
-      "details_file": "catalog/pack-details/144.json"
-    },
-    {
-      "identifier": 143,
-      "name": "Princess Stickers 1",
-      "publisher": "Romantic Stickers",
-      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/143/tray.png",
-      "premium": "false",
-      "animated": "false",
-      "downloads": "909",
-      "size": "763 KB",
-      "created": "4 years ago",
-      "sticker_count": 20,
-      "details_file": "catalog/pack-details/143.json"
-    },
-    {
-      "identifier": 142,
-      "name": "Couple Love Stickers 20",
-      "publisher": "Romantic Stickers",
-      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/142/tray.png",
-      "premium": "true",
-      "animated": "false",
-      "downloads": "893",
-      "size": "684 KB",
-      "created": "4 years ago",
-      "sticker_count": 19,
-      "details_file": "catalog/pack-details/142.json"
-    },
-    {
-      "identifier": 141,
-      "name": "Love Stickers 17",
-      "publisher": "Romantic Stickers",
-      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/141/tray.png",
-      "premium": "false",
-      "animated": "false",
-      "downloads": "634",
-      "size": "229 KB",
-      "created": "4 years ago",
-      "sticker_count": 17,
-      "details_file": "catalog/pack-details/141.json"
-    },
-    {
       "identifier": 140,
       "name": "Animal Love Stickers 1",
       "publisher": "Romantic Stickers",
@@ -78,6 +13,71 @@
       "created": "4 years ago",
       "sticker_count": 30,
       "details_file": "catalog/pack-details/140.json"
+    },
+    {
+      "identifier": 139,
+      "name": "Love Stickers 16",
+      "publisher": "Romantic Stickers",
+      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/139/tray.png",
+      "premium": "false",
+      "animated": "false",
+      "downloads": "823",
+      "size": "490 KB",
+      "created": "4 years ago",
+      "sticker_count": 18,
+      "details_file": "catalog/pack-details/139.json"
+    },
+    {
+      "identifier": 138,
+      "name": "Couple Love Stickers 19",
+      "publisher": "Romantic Stickers",
+      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/138/tray.png",
+      "premium": "true",
+      "animated": "false",
+      "downloads": "234",
+      "size": "545 KB",
+      "created": "4 years ago",
+      "sticker_count": 20,
+      "details_file": "catalog/pack-details/138.json"
+    },
+    {
+      "identifier": 126,
+      "name": "Baby Stickers 7 (Animated)",
+      "publisher": "Romantic Stickers",
+      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/126/tray.png",
+      "premium": "true",
+      "animated": "true",
+      "downloads": "2.88 K",
+      "size": "6 MB",
+      "created": "5 years ago",
+      "sticker_count": 15,
+      "details_file": "catalog/pack-details/126.json"
+    },
+    {
+      "identifier": 121,
+      "name": "Baby Stickers 6",
+      "publisher": "Romantic Stickers",
+      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/121/tray.png",
+      "premium": "true",
+      "animated": "false",
+      "downloads": "925",
+      "size": "298 KB",
+      "created": "5 years ago",
+      "sticker_count": 15,
+      "details_file": "catalog/pack-details/121.json"
+    },
+    {
+      "identifier": 82,
+      "name": "Love Stickers 15",
+      "publisher": "Romantic Stickers",
+      "tray_image_url": "https://raw.githubusercontent.com/AllProject789/LoveSticker_AD/main/images/packs/82/tray.png",
+      "premium": "false",
+      "animated": "false",
+      "downloads": "3.93 K",
+      "size": "706 KB",
+      "created": "5 years ago",
+      "sticker_count": 30,
+      "details_file": "catalog/pack-details/82.json"
     }
   ]
 }
